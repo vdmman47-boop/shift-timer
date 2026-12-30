@@ -1,0 +1,353 @@
+<resources>
+    <string name="app_name">شیفت کار</string>
+
+    <!-- Navigation -->
+    <string name="nav_clock">ساعت</string>
+    <string name="nav_schedule">برنامه شیفت</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- Phases -->
+    <string name="phase_work">ساعت کار</string>
+    <string name="phase_rest">زمان استراحت</string>
+    <string name="phase_before_shift">تا شروع شیفت</string>
+    <string name="phase_after_shift">پایان شیفت</string>
+    <string name="phase_work_short">کار</string>
+    <string name="phase_rest_short">استراحت</string>
+
+    <!-- Countdown labels -->
+    <string name="remaining_to_rest">مانده تا استراحت</string>
+    <string name="remaining_to_work">مانده تا شروع کار</string>
+    <string name="remaining_to_shift_start">مانده تا شروع شیفت</string>
+    <string name="remaining_shift_total">مانده از کل شیفت</string>
+    <string name="next_shift_start">شروع شیفت بعدی</string>
+    <string name="current_time_label">ساعت فعلی</string>
+    <string name="next_transition_label">تغییر بعدی</string>
+    <string name="current_block_label">بازه فعلی</string>
+    <string name="shift_hours_label">ساعت شیفت</string>
+
+    <!-- Modes -->
+    <string name="mode_first_default">استراحت اول</string>
+    <string name="mode_second_default">استراحت دوم</string>
+    <string name="mode_third_default">استراحت سوم</string>
+    <string name="rest_mode_title">انتخاب حالت استراحت</string>
+    <string name="work_duration_label">مدت کار</string>
+    <string name="rest_duration_label">مدت استراحت</string>
+    <string name="offset_duration_label">تأخیر شروع استراحت</string>
+    <string name="minutes_unit">دقیقه</string>
+    <string name="edit_mode_label">ویرایش</string>
+    <string name="mode_name_label">نام حالت</string>
+    <string name="quick_presets_label">الگوهای آماده</string>
+    <string name="preset_note_minutes">دقیقه</string>
+    <string name="preset_note_one_half">یک / نیم</string>
+    <string name="preset_note_one_one">یک / یک</string>
+    <string name="preset_note_2_15">2/15</string>
+    <string name="preset_note_2_5">2/5</string>
+
+    <!-- Dial View Switch -->
+    <string name="dial_analog_12h">ساعت 12 ساعته</string>
+    <string name="dial_full_shift">کل شیفت</string>
+
+    <!-- Schedule -->
+    <string name="shift_window_title">بازه زمانی شیفت</string>
+    <string name="shift_start_label">شروع کار</string>
+    <string name="shift_end_label">پایان کار</string>
+    <string name="overnight_badge">شیفت شبانه</string>
+    <string name="timeline_title">زمان‌بندی کامل شیفت</string>
+    <string name="total_work_summary">جمع کار</string>
+    <string name="total_rest_summary">جمع استراحت</string>
+    <string name="active_now_badge">در حال اجرا</string>
+    <string name="done_badge">گذشته</string>
+    <string name="upcoming_badge">پیش رو</string>
+    <string name="empty_schedule_tip">بازه شروع و پایان شیفت را تنظیم کنید تا برنامه رنگ‌بندی‌شده نمایش داده شود.</string>
+
+    <!-- Audio & Alerts -->
+    <string name="alert_work_title">زمان شروع کار</string>
+    <string name="alert_work_body">استراحت به پایان رسید. نوبت شروع دوباره کار است.</string>
+    <string name="alert_rest_title">وقت استراحت رسید</string>
+    <string name="alert_rest_body">خسته نباشید! اکنون زمان استراحت شماست.</string>
+    <string name="alert_end_title">پایان شیفت کاری</string>
+    <string name="alert_end_body">شیفت کاری شما به پایان رسید. روز خوبی داشته باشید!</string>
+    <string name="alert_dismiss">متوجه شدم</string>
+    <string name="sound_on">صدا روشن</string>
+    <string name="sound_off">بی‌صدا</string>
+    <string name="melody_settings_title">تنظیمات زنگ و ملودی</string>
+    <string name="work_melody_label">ملودی شروع کار</string>
+    <string name="rest_melody_label">ملودی شروع استراحت</string>
+    <string name="end_melody_label">ملودی پایان شیفت</string>
+    <string name="melody_preview">پخش نمونه</string>
+    <string name="volume_label">بلندی صدا</string>
+    <string name="repeat_label">تکرار زنگ</string>
+    <string name="vibration_label">لرزش هنگام زنگ</string>
+    <string name="auto_alarm_label">اعلان خودکار زمان تغییر</string>
+    <string name="background_notify_label">اعلان در پس‌زمینه</string>
+
+    <!-- Melody names -->
+    <string name="melody_vdm_fx_1">VDM FX 1</string>
+    <string name="melody_vdm_fx_2">VDM FX 2</string>
+    <string name="melody_vdm_fx_3">VDM FX 3</string>
+    <string name="melody_vdm_fx_4">VDM FX 4</string>
+    <string name="melody_seiko">ساعت سیکو</string>
+    <string name="melody_siren">آژیر صنعتی</string>
+    <string name="melody_triple_beep">بیپ سه‌گانه</string>
+    <string name="melody_custom">آهنگ دلخواه از گوشی</string>
+
+    <!-- Display settings -->
+    <string name="display_settings_title">نمایش و ذخیره</string>
+    <string name="dark_theme_label">حالت شب (تاریک)</string>
+    <string name="keep_screen_on_label">روشن ماندن صفحه ساعت</string>
+    <string name="saved_auto_note">تمام تنظیمات به صورت خودکار ذخیره می‌شوند.</string>
+    <string name="reset_defaults_label">بازگردانی پیش‌فرض</string>
+
+    <!-- Dialogs -->
+    <string name="confirm">تأیید</string>
+    <string name="cancel">انصراف</string>
+    <string name="save">ذخیره</string>
+    <string name="select_start_time">انتخاب ساعت شروع کار</string>
+    <string name="select_end_time">انتخاب ساعت پایان کار</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">زنگ‌های شیفت کاری</string>
+    <string name="notif_channel_desc">اعلان صوتی شروع کار، استراحت و پایان شیفت</string>
+    <string name="notif_permission_prompt">برای دریافت زنگ و اعلان در پس‌زمینه، مجوز اعلان را فعال کنید.</string>
+    <string name="notif_permission_btn">فعال‌سازی اعلان</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_sound_toggle">تغییر وضعیت صدا</string>
+    <string name="cd_keep_screen_toggle">روشن ماندن صفحه</string>
+    <string name="cd_play_melody">پخش نمونه ملودی</string>
+    <string name="cd_stop_melody">توقف پخش</string>
+    <string name="cd_increase">افزایش</string>
+    <string name="cd_decrease">کاهش</string>
+    <string name="cd_clock_dial">صفحه ساعت رنگی شیفت کاری</string>
+    <string name="widget_description">ویجت ۴×۴ ساعت شیفت با نمایش رنگی ساعت کار و استراحت، شمارش معکوس زنده و انتخاب حالت استراحت</string>
+
+    <!-- Jalali Calendar & Bi-weekly -->
+    <string name="nav_calendar">تقویم</string>
+    <string name="calendar_title">تقویم شمسی شیفت</string>
+    <string name="calendar_subtitle">بازه دو هفته‌ای را انتخاب و حالت استراحت را ثبت کنید</string>
+    <string name="biweekly_selected_label">دوره دو هفته‌ای انتخاب‌شده</string>
+    <string name="biweekly_prev">دو هفته قبل</string>
+    <string name="biweekly_next">دو هفته بعد</string>
+    <string name="biweekly_prev_week">هفته قبل</string>
+    <string name="biweekly_next_week">هفته بعد</string>
+    <string name="biweekly_start_hint">شروع هر هفته را انتخاب کنید؛ 14 روز علامت‌گذاری می‌شود</string>
+    <string name="biweekly_go_today">امروز</string>
+    <string name="biweekly_assign_label">حالت استراحت این دو هفته</string>
+    <string name="biweekly_clear_label">حذف انتخاب</string>
+    <string name="biweekly_auto_rotate">چیدمان چرخشی خودکار</string>
+    <string name="biweekly_auto_rotate_desc">پر کردن ۶ دوره دو هفته‌ای متوالی (اول ← دوم ← سوم)</string>
+    <string name="biweekly_roster_title">برنامه دوره‌های دو هفته‌ای</string>
+    <string name="auto_calendar_toggle">چرخش خودکار روزانه و تقویم (شنبه تا جمعه)</string>
+    <string name="biweekly_this_period_badge">دوره فعلی</string>
+    <string name="biweekly_unassigned">انتخاب نشده</string>
+    <string name="rotation_pattern_label">ترتیب شروع:</string>
+
+    <string name="loud_alarm_badge">بلند (محیط شلوغ)</string>
+
+    <!-- Morning / Night shift presets & Comparison Table -->
+    <string name="morning_shift_preset">شیفت صبح</string>
+    <string name="night_shift_preset">شیفت شب</string>
+    <string name="reset_shift_times_default">برگشت به پیش‌فرض</string>
+    <string name="shift_times_reset_toast">زمان شیفت صبح و شب به حالت پیش‌فرض بازگشت</string>
+    <string name="save_as_morning_shift">ذخیره به‌عنوان شیفت صبح</string>
+    <string name="save_as_night_shift">ذخیره به‌عنوان شیفت شب</string>
+    <string name="saved_as_morning_toast">ساعت فعلی به‌عنوان شیفت صبح شخصی ذخیره شد</string>
+    <string name="saved_as_night_toast">ساعت فعلی به‌عنوان شیفت شب شخصی ذخیره شد</string>
+    <string name="custom_preset_badge">شخصی</string>
+    <string name="schedule_view_table">جدول کامل (1 و 2 و 3)</string>
+    <string name="schedule_view_list">فهرست زمانی</string>
+    <string name="table_time_column">ساعت</string>
+    <string name="table_summary_row">جمع کل</string>
+    <string name="table_tap_hint">روی نام هر ستون بزنید تا حالت فعال شود</string>
+    <string name="two_half_hours_preset">2.5 ساعت</string>
+
+    <!-- About / App Information -->
+    <string name="info_section_title">اطلاعات و نسخه</string>
+    <string name="info_version_label">نسخه</string>
+    <string name="info_creator_label">طراحی و امضا</string>
+    <string name="info_creator_name">Vahidrum</string>
+
+    <!-- Custom Sounds -->
+    <string name="pick_audio_file">انتخاب آهنگ از گوشی</string>
+    <string name="custom_sound_selected">انتخاب شده:</string>
+    <string name="custom_sound_none">هنوز آهنگی انتخاب نشده</string>
+    <string name="clear_custom_sound">حذف آهنگ دلخواه</string>
+
+    <!-- Pre-Alert & Repeat Until Dismissed & Snooze -->
+    <string name="pre_alert_label">هشدار پیش‌خبر قبل از تعویض</string>
+    <string name="pre_alert_off">خاموش</string>
+    <string name="pre_alert_title">یادآوری پیش‌خبر</string>
+    <string name="pre_alert_body">چند دقیقه تا زمان تغییر بازه بعدی باقی مانده است.</string>
+    <string name="repeat_until_dismissed_label">تکرار مداوم زنگ تا زمان تأیید شما</string>
+    <string name="alert_stop_button">توقف زنگ</string>
+    <string name="alert_snooze_button">تعویق 5 دقیقه</string>
+    <string name="test_full_alarm_label">تست کامل زنگ و صفحه هشدار</string>
+    <string name="ongoing_notif_channel_name">نوار وضعیت زنده شیفت</string>
+    <string name="ongoing_notif_channel_desc">نمایش همیشگی بازه فعلی و شمارش معکوس در نوار وضعیت</string>
+    <string name="ongoing_notif_toggle">نمایش همیشگی زمان در نوار وضعیت</string>
+
+    <!-- Desk Mode -->
+    <string name="desk_mode_open">حالت رومیزی تمام‌صفحه</string>
+    <string name="desk_mode_exit">خروج از حالت رومیزی</string>
+    <string name="desk_mode_badge">حالت رومیزی</string>
+    <string name="desk_position_label">وضعیت فعلی</string>
+    <string name="desk_block_of_total">بازه %1$d از %2$d</string>
+    <string name="desk_current_phase_range">زمان این بازه</string>
+
+    <!-- Export PNG / PDF -->
+    <string name="export_table_png">اشتراک تصویر</string>
+    <string name="export_table_pdf">خروجی PDF</string>
+    <string name="export_menu_button">خروجی و اشتراک</string>
+    <string name="export_share_title">اشتراک‌گذاری برنامه شیفت</string>
+    <string name="export_error_msg">خطا در ساخت فایل خروجی</string>
+    <string name="biweekly_editor_expand_hint">برای تنظیم دوره دو هفته‌ای بزنید</string>
+    <string name="cd_expand_section">باز کردن بخش</string>
+    <string name="cd_collapse_section">بستن بخش</string>
+
+    <!-- Bi-weekly Morning / Night shift assignment -->
+    <string name="biweekly_shift_type_label">نوع شیفت این دو هفته</string>
+    <string name="shift_type_morning">صبح</string>
+    <string name="shift_type_night">شب</string>
+
+    <!-- Monthly History & Stats -->
+    <string name="monthly_stats_title">آمار ماه جاری</string>
+    <string name="record_today_shift">ثبت کارکرد امروز</string>
+    <string name="recorded_today_badge">ثبت شد</string>
+    <string name="stats_shifts_count">تعداد شیفت</string>
+    <string name="stats_work_total">مجموع کار</string>
+    <string name="stats_rest_total">مجموع استراحت</string>
+    <string name="stats_empty_hint">با زدن «ثبت کارکرد امروز» یا پایان شیفت، آمار ماهانه شما ذخیره می‌شود.</string>
+    <string name="export_stats_csv">خروجی گزارش</string>
+
+    <!-- Shift Start / End Fading Greetings -->
+    <string name="greeting_shift_start">درود بر شما</string>
+    <string name="greeting_shift_start_sub">شیفت کاری آغاز شد؛ روزی خوش و پرانرژی داشته باشید</string>
+    <string name="greeting_shift_end">خداقوت</string>
+    <string name="greeting_shift_end_sub">شیفت کاری به پایان رسید؛ خسته نباشید</string>
+    <string name="preview_greeting_start">پیش‌نمایش «درود بر شما»</string>
+    <string name="preview_greeting_end">پیش‌نمایش «خداقوت»</string>
+    <string name="edit_history_title">ویرایش سابقه کارکرد</string>
+    <string name="edit_history_date">تاریخ: %s</string>
+    <string name="work_minutes_label">دقیقه کار</string>
+    <string name="rest_minutes_label">دقیقه استراحت</string>
+    <string name="delete_record_btn">حذف سابقه</string>
+    <string name="daily_rotation_title">چرخش روزانه هفته (شنبه ← جمعه):</string>
+    <string name="mode_first_tiny">اول</string>
+    <string name="mode_second_tiny">دوم</string>
+    <string name="mode_third_tiny">سوم</string>
+    <string name="history_month_days_title">روزهای ثبت‌شده این ماه:</string>
+    <string name="history_work_prefix">کار: %s</string>
+    <string name="history_rest_prefix">استراحت: %s</string>
+    <string name="edit_action_cd">ویرایش</string>
+    <string name="daily_rotation_dialog_title">تنظیم چرخش روزانه هفته</string>
+    <string name="daily_rotation_dialog_desc">حالت استراحت هر روز هفته (شنبه تا جمعه) را تعیین کنید:</string>
+    <string name="daily_rotation_reset_btn">پیش‌فرض (۱، ۲، ۳)</string>
+    <string name="daily_rotation_edit_btn">تنظیم چرخش هفته</string>
+    <string name="daily_rotation_day_set_toast">%1$s: %2$s تنظیم شد</string>
+    <string name="preset_all_first">همه استراحت اول</string>
+    <string name="preset_all_second">همه استراحت دوم</string>
+    <string name="preset_all_third">همه استراحت سوم</string>
+    <string name="preset_cyclic_123">چرخشی متوالی (۱، ۲، ۳)</string>
+    <string name="daily_rotation_settings_title">برنامه چرخش روزانه هفته</string>
+    <string name="daily_rotation_tap_hint">برای تغییر سریع، روی هر روز بزنید یا دکمه تنظیم را انتخاب کنید.</string>
+
+    <!-- Smart First Rest (30/60) & Manual Adjustment -->
+    <string name="schedule_mode_smart">تنظیم هوشمند</string>
+    <string name="schedule_mode_manual">تنظیم دستی</string>
+    <string name="first_rest_duration_label">استراحت اول پیش از آغاز کار:</string>
+    <string name="first_rest_30_btn">۳۰ دقیقه</string>
+    <string name="first_rest_60_btn">۶۰ دقیقه</string>
+    <string name="first_rest_smart_hint">در حالت هوشمند، کار و استراحت هر سه گروه به‌صورت خودکار هماهنگ می‌شود.</string>
+    <string name="first_rest_promoted_note">با انتخاب ۶۰ دقیقه روی الگوی ۶۰/۳۰، چرخه هوشمندانه روی ۶۰/۶۰ تنظیم می‌شود.</string>
+    <string name="manual_mode_hint">تغییرات فقط روی حالت انتخاب‌شده اعمال می‌شود و الگوی شروع حفظ می‌گردد.</string>
+    <string name="opening_phase_label">شروع شیفت با:</string>
+    <string name="start_with_work">شروع با کار</string>
+    <string name="start_with_rest">شروع با استراحت</string>
+    <string name="opening_duration_label">مدت بازه اول</string>
+    <string name="sync_all_modes_btn">اعمال به همه حالت‌ها</string>
+    <string name="reset_mode_smart_btn">بازنشانی هوشمند این حالت</string>
+
+    <!-- Share -->
+    <string name="share_schedule_text">اشتراک متنی برنامه</string>
+    <string name="share_shift_button">اشتراک‌گذاری برنامه شیفت</string>
+    <string name="share_error_msg">خطا در اشتراک‌گذاری</string>
+
+    <!-- Day Notes / Leave / Shift Change Reasons -->
+    <string name="day_note_card_title">یادداشت / دلیل مرخصی</string>
+    <string name="day_note_add_hint">برای ثبت مرخصی، استعلاجی یا دلیل تغییر شیفت این روز بزنید</string>
+    <string name="day_note_dialog_title">یادداشت روز</string>
+    <string name="day_note_field_label">یادداشت یا دلیل تغییر شیفت</string>
+    <string name="day_note_delete_btn">حذف یادداشت</string>
+    <string name="day_note_reason_leave">مرخصی</string>
+    <string name="day_note_reason_sick">استعلاجی</string>
+    <string name="day_note_reason_swap">جایگزینی شیفت</string>
+    <string name="day_note_reason_overtime">اضافه‌کاری</string>
+    <string name="day_note_reason_mission">مأموریت</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_section_label">پشتیبان‌گیری و بازیابی</string>
+    <string name="backup_create_btn">ساخت فایل بکاپ</string>
+    <string name="backup_restore_btn">بازیابی از فایل</string>
+    <string name="backup_success_msg">فایل پشتیبان با موفقیت ذخیره شد</string>
+    <string name="backup_error_msg">خطا در ذخیره فایل پشتیبان</string>
+    <string name="restore_success_msg">تنظیمات و سوابق با موفقیت بازیابی شد</string>
+    <string name="restore_error_msg">فایل انتخاب‌شده معتبر نیست</string>
+
+    <!-- Widget Pre-Alert Warnings -->
+    <string name="widget_warn_rest_ending">⚠️ %d دقیقه تا پایان استراحت</string>
+    <string name="widget_warn_work_ending">⏰ %d دقیقه تا شروع استراحت</string>
+
+    <!-- Sound Profiles & Pre-Alert Melody -->
+    <string name="sound_profile_label">پروفایل سریع صدا</string>
+    <string name="sound_profile_silent">بی‌صدا</string>
+    <string name="sound_profile_normal">معمولی</string>
+    <string name="sound_profile_loud">محیط شلوغ</string>
+    <string name="pre_alert_melody_label">ملودی هشدار پیش‌خبر</string>
+
+    <!-- 3 Custom Named Shift Presets -->
+    <string name="custom_presets_title">حالت‌های شخصی ذخیره‌شده</string>
+    <string name="custom_presets_subtitle">تا ۳ تنظیم کامل را با نام دلخواه ذخیره و با یک لمس اجرا کنید</string>
+    <string name="custom_preset_slot_label">حالت شخصی %d</string>
+    <string name="custom_preset_empty">خالی</string>
+    <string name="custom_preset_save_btn">ذخیره فعلی</string>
+    <string name="custom_preset_apply_btn">اعمال</string>
+    <string name="custom_preset_rename_title">نام دلخواه حالت شخصی</string>
+    <string name="custom_preset_name_label">نام حالت (مثلاً شیفت تابستانی)</string>
+    <string name="custom_preset_overwrite_btn">ذخیره تنظیم فعلی با این نام</string>
+    <string name="custom_preset_saved_toast">«%s» ذخیره شد</string>
+    <string name="custom_preset_applied_toast">«%s» اعمال شد</string>
+    <string name="custom_preset_deleted_toast">حالت شخصی حذف شد</string>
+    <string name="custom_preset_edit_cd">ویرایش نام یا جایگزینی</string>
+    <string name="custom_preset_delete_cd">حذف حالت شخصی</string>
+
+    <!-- Desk Mode Controls -->
+    <string name="desk_mode_switch_analog">تغییر به ساعت آنالوگ</string>
+    <string name="desk_mode_switch_digital">تغییر به ساعت دیجیتال</string>
+    <string name="desk_mode_dim_toggle">حالت شب کم‌نور</string>
+    <string name="desk_mode_rotate_toggle">چرخش افقی صفحه</string>
+    <string name="desk_next_marker_label">نشانگر تغییر بعدی</string>
+
+    <!-- Mid-Shift Schedule Change Confirmation -->
+    <string name="mid_shift_change_title">آیا از این به بعد تغییر کند؟</string>
+    <string name="mid_shift_change_body">شما در میانه شیفت هستید (%s). اگر «بله» را بزنید، بخش سپری‌شده ثابت می‌ماند و فقط زمان باقی‌مانده تا پایان شیفت تغییر می‌کند. اگر «خیر» را بزنید، کل شیفت بازچینی می‌شود.</string>
+    <string name="mid_shift_change_yes">بله، از این به بعد</string>
+    <string name="mid_shift_change_no">خیر، کل شیفت</string>
+    <string name="mid_shift_active_badge">تغییر از ساعت %s</string>
+    <string name="mid_shift_clear_btn">بازگشت به کل شیفت</string>
+    <string name="staged_changes_label">تغییرات آماده اعمال: کار %1$d / استراحت %2$d دقیقه</string>
+    <string name="staged_apply_btn">اعمال تغییرات</string>
+    <string name="staged_discard_btn">لغو</string>
+
+    <!-- Download Link -->
+    <string name="download_link_title">لینک دانلود برنامه</string>
+    <string name="download_link_placeholder">https://…</string>
+    <string name="download_link_hint">لینک واقعی دانلود (مثل گوگل‌درایو، گیت‌هاب یا وب‌سایت) را وارد کنید تا هنگام اشتراک‌گذاری هم ارسال شود.</string>
+    <string name="download_link_save_btn">ذخیره لینک</string>
+    <string name="download_link_open_btn">باز کردن</string>
+    <string name="download_link_copy_btn">کپی</string>
+    <string name="download_link_share_btn">اشتراک لینک</string>
+    <string name="download_link_saved_toast">لینک دانلود ذخیره شد</string>
+    <string name="download_link_copied_toast">لینک کپی شد</string>
+    <string name="download_link_cleared_toast">لینک دانلود حذف شد</string>
+    <string name="download_link_invalid_toast">لینک باید با http:// یا https:// شروع شود</string>
+</resources>

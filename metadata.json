@@ -1,0 +1,6 @@
+{
+  "name": "شیفت کار",
+  "description": "ساعت و تایمر هوشمند شیفت کاری با سه حالت استراحت، رنگ‌بندی ساعت کار و استراحت، شمارش معکوس و زنگ ملودی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
