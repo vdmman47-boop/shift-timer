@@ -125,7 +125,11 @@ class ShiftPreferencesRepository(context: Context) {
                 deskClockDimMode = prefs.getBoolean(KEY_DESK_CLOCK_DIM, defaults.deskClockDimMode),
                 deskClockLandscapeLock = prefs.getBoolean(KEY_DESK_CLOCK_LANDSCAPE, defaults.deskClockLandscapeLock),
                 midShiftOverride = prefs.getString(KEY_MID_SHIFT_OVERRIDE_JSON, null)?.let { parseMidShiftOverride(it) },
-                downloadLink = prefs.getString(KEY_DOWNLOAD_LINK, defaults.downloadLink).orEmpty().trim().take(300),
+                downloadLink = prefs.getString(KEY_DOWNLOAD_LINK, defaults.downloadLink)
+                    .orEmpty()
+                    .trim()
+                    .take(300)
+                    .ifBlank { defaults.downloadLink },
             )
         } catch (_: Exception) {
             defaults

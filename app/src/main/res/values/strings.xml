@@ -340,8 +340,8 @@
 
     <!-- Download Link -->
     <string name="download_link_title">لینک دانلود برنامه</string>
-    <string name="download_link_placeholder">https://…</string>
-    <string name="download_link_hint">لینک واقعی دانلود (مثل گوگل‌درایو، گیت‌هاب یا وب‌سایت) را وارد کنید تا هنگام اشتراک‌گذاری هم ارسال شود.</string>
+    <string name="download_link_placeholder">https://play.google.com/store/apps/details?id=…</string>
+    <string name="download_link_hint">لینک دانلود برنامه در گوگل‌پلی به‌صورت پیش‌فرض تنظیم شده و در صورت نیاز می‌توانید آن را ویرایش کنید.</string>
     <string name="download_link_save_btn">ذخیره لینک</string>
     <string name="download_link_open_btn">باز کردن</string>
     <string name="download_link_copy_btn">کپی</string>

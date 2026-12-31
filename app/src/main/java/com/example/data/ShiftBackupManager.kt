@@ -293,7 +293,10 @@ object ShiftBackupManager {
                 deskClockAnalog = root.optBoolean("deskClockAnalog", fallback.deskClockAnalog),
                 deskClockDimMode = root.optBoolean("deskClockDimMode", fallback.deskClockDimMode),
                 deskClockLandscapeLock = root.optBoolean("deskClockLandscapeLock", fallback.deskClockLandscapeLock),
-                downloadLink = root.optString("downloadLink", fallback.downloadLink).trim().take(300),
+                downloadLink = root.optString("downloadLink", fallback.downloadLink)
+                    .trim()
+                    .take(300)
+                    .ifBlank { fallback.downloadLink },
             )
         } catch (_: Exception) {
             null

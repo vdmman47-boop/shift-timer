@@ -191,8 +191,8 @@ data class ShiftConfig(
     val deskClockLandscapeLock: Boolean = false,
     /** Active "from now on" schedule override scoped strictly to the current shift instance */
     val midShiftOverride: MidShiftScheduleOverride? = null,
-    /** Optional user-configured download link (http/https) included when sharing the app */
-    val downloadLink: String = "",
+    /** App download link (Google Play by default, editable by user) included when sharing */
+    val downloadLink: String = DEFAULT_DOWNLOAD_LINK,
 ) {
     fun customSoundUriFor(kind: AlertKind): String? = when (kind) {
         AlertKind.WORK_START -> workCustomSoundUri
@@ -263,6 +263,8 @@ data class ShiftConfig(
         const val DEFAULT_NIGHT_START_MINUTE = 0
         const val DEFAULT_NIGHT_END_HOUR = 5
         const val DEFAULT_NIGHT_END_MINUTE = 30
+        const val DEFAULT_DOWNLOAD_LINK =
+            "https://play.google.com/store/apps/details?id=com.aistudio.shiftclock.nvqtwk"
         /**
          * Exact requested rotation order (cycle = 60m work + 30m rest = 90m):
          * - استراحت اول (offset = 60): 30m Rest, then 60m Work, then repeat (30m Rest / 60m Work)
